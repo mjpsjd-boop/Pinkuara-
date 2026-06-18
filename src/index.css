@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Aesthetic Premium Emerald & Cashmere Palette (Deep Imperial Jade & Noble Sandstone) */
+  --color-rose-50: #f0f7f3;      /* Soft mist jade */
+  --color-rose-100: #daebe1;     /* Jade ice breeze */
+  --color-rose-150: #c2ddd0;
+  --color-rose-200: #a5ccbb;     /* Sage shadow */
+  --color-rose-300: #7baf98;
+  --color-rose-350: #5d977e;
+  --color-rose-400: #448067;
+  --color-rose-450: #356b54;
+  --color-rose-500: #225841;     /* Imperial Jade */
+  --color-rose-600: #16402e;     /* Deep Forest Emerald */
+  --color-rose-650: #123627;
+  --color-rose-700: #0d291e;     /* Midnight Velvet Forest */
+  --color-rose-800: #081d15;
+  --color-rose-900: #04120d;     /* Palace Hearth Anchor */
+  --color-rose-950: #020806;
+
+  --color-pink-50: #fafaf6;      /* Pearl Cream */
+  --color-pink-100: #f5f3e9;     /* Soft Linen Cream */
+  --color-pink-200: #e8e3d0;     /* Alabaster Sand */
+  --color-pink-300: #d0c8ae;     /* Brushed Brass Tint */
+  --color-pink-400: #b8ac8f;
+  --color-pink-500: #9e9172;     /* Muted Bronze */
+  --color-pink-550: #8c8062;
+  --color-pink-600: #7a6e53;     /* Crown Khaki */
+  --color-pink-700: #625841;
+  --color-pink-800: #4a4231;
+  --color-pink-900: #2f2a1f;
+}
+
+/* Base style overrides */
+body {
+  font-family: var(--font-sans);
+  background-color: #faf9f6; /* Elegant soft ivory albaster off-white */
+  color: #1c1917; /* Noble dark charcoal */
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf9f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #a5ccbb;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #225841;
+}
+
+/* Projection ring interactive visualizer container */
+.projection-viewfinder {
+  perspective: 1000px;
+}
